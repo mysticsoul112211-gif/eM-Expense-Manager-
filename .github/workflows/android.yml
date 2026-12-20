@@ -1,1 +1,5 @@
 
+      - name: Extract project ZIP
+        run: |
+          unzip -o eM_Expense_Manager_Complete_Source.zip -d .
+          ls -la
